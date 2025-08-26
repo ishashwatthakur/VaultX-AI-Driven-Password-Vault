@@ -9,35 +9,61 @@
 
 VaultX is a comprehensive, secure Android application designed to help users safeguard their sensitive information through advanced encryption and AI-driven features. Built with modern Android development practices, VaultX offers an intuitive user experience via Jetpack Compose while maintaining industry-standard security protocols to protect your passwords, personal notes, and credentials.
 
-## 📸 App Screenshots
+## 📸 App Walkthrough
 
-### 🔐 Start Page
-![Start](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Start.jpg?raw=true)
+### 1. 🔐 Start, Set Master Key & Weak Key
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Start.jpg?raw=true" width="90%"/><br/>
+      <b>Start Page</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Set%20Key.jpg?raw=true" width="90%"/><br/>
+      <b>Set Master Key</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Weak%20Key.jpg?raw=true" width="90%"/><br/>
+      <b>Weak Key Warning</b>
+    </td>
+  </tr>
+</table>
 
-### 🔑 Set Master Key
-![Set Key](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Set%20Key.jpg?raw=true)
+### 2. ✅ Strong Key, 🔒 Secure Key & 🏠 Home Page
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Strong%20Key.jpg?raw=true" width="90%"/><br/>
+      <b>Strong Key</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Secure%20Key.jpg?raw=true" width="90%"/><br/>
+      <b>Secure Key</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Initial%20Page.jpg?raw=true" width="90%"/><br/>
+      <b>Home Page</b>
+    </td>
+  </tr>
+</table>
 
-### ⚠️ Weak Key Warning
-![Weak Key](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Weak%20Key.jpg?raw=true)
-
-### ✅ Strong Key Confirmation
-![Strong Key](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Strong%20Key.jpg?raw=true)
-
-### 🔒 AES-256 Encrypted Secure Key
-![Secure Key](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Secure%20Key.jpg?raw=true)
-
-### 🏠 Home / Initial Page
-![Initial Page](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Initial%20Page.jpg?raw=true)
-
-### 📂 Password Storage Page
-![Password Page](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Password%20Page.jpg?raw=true)
-
-### ✨ Features Highlight
-![Features](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Features.jpg?raw=true)
-
-### ⚙️ Settings Page
-![Settings Page](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Setting%20Page.jpg?raw=true)
-
+### 3. 📂 Password Storage, ✨ Features & ⚙️ Settings
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Password%20Page.jpg?raw=true" width="90%"/><br/>
+      <b>Password Storage</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Features.jpg?raw=true" width="90%"/><br/>
+      <b>Features Highlight</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault/blob/main/Setting%20Page.jpg?raw=true" width="90%"/><br/>
+      <b>Settings</b>
+    </td>
+  </tr>
+</table>
 
 ## 🌟 Key Features
 
